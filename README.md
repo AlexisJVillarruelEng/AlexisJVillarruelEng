@@ -36,6 +36,15 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 
 ## *Proyectos*
 
+<table><tr><td width="100%">
+<h3 align="center">Kargo | Web App (PWA)</h3>
+<div align="center">
+<a href="https://transporte-carga.alexisvillarruelj14.workers.dev" target="_blank">
+<img src="https://img.shields.io/badge/VER_APP-0B6E4F?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+<p>Plataforma que conecta clientes con transportistas de carga verificados en Perú: búsqueda, solicitud de viaje, chat, enlace para el conductor con evidencias e incidentes, comprobantes, notificaciones push e instalación como app. React + TypeScript, Hono en Cloudflare Workers, Postgres (Neon), R2 y CI/CD con GitHub Actions.</p>
+</div></td></tr></table>
+
+
 <table>
 <tr>
 <td width="50%">
