@@ -38,10 +38,12 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 
 <table>
 <tr>
-<td width="100%">
+<td width="50%" valign="top">
 <h3 align="center">Kargo | Web App (PWA)</h3>
 <div align="center">
-<a href="https://transporte-carga.alexisvillarruelj14.workers.dev" target="_blank"><img src="assets/kargo.png" width="400" alt="Kargo Web App"></a>
+<img src="assets/kargo-logo.png" width="64" alt="Logo de Kargo">
+<br><br>
+<a href="https://transporte-carga.alexisvillarruelj14.workers.dev" target="_blank"><img src="assets/kargo-web.png" width="400" alt="Kargo Web App"></a>
 <p>
 <a href="https://transporte-carga.alexisvillarruelj14.workers.dev" target="_blank">
 <img src="https://img.shields.io/badge/VER_APP-ff9?style=for-the-badge&logo=googlechrome&logoColor=black">
@@ -50,13 +52,23 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 <p>Plataforma web que conecta clientes con transportistas de carga verificados en Perú: búsqueda, solicitud de viaje, chat, enlace para el conductor con evidencias e incidentes, comprobantes, notificaciones push e instalación como app. Construida con React + TypeScript, Hono en Cloudflare Workers, Postgres (Neon), R2 y CI/CD mediante GitHub Actions.</p>
 </div>
 </td>
+<td width="50%" valign="top">
+<h3 align="center">Pactado (Oficios Pro) | Web App</h3>
+<div align="center">
+<img src="assets/pactado-logo.png" width="64" alt="Logo de Pactado">
+<br><br>
+<a href="https://pactado.alexisvillarruelj14.workers.dev" target="_blank"><img src="assets/pactado-web.png" width="400" alt="Pactado Web App"></a>
+<p>
+<a href="https://pactado.alexisvillarruelj14.workers.dev" target="_blank">
+<img src="https://img.shields.io/badge/VER_APP-ff9?style=for-the-badge&logo=googlechrome&logoColor=black">
+</a>
+</p>
+<p>Plataforma web (demo) que conecta clientes con técnicos y profesionales en Lima: publicas lo que necesitas, recibes ofertas y pactas el precio antes de empezar. Incluye chat en vivo, llamadas de voz y video, reseñas y panel de administración. Construida con React + TypeScript, Hono en Cloudflare Workers, Postgres (Neon), R2 y CI/CD mediante GitHub Actions.</p>
+</div>
+</td>
 </tr>
-</table>
-
-
-<table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 <h3 align="center">App FLAVO | Android </h3>
 <div align="center">
 <a href="https://github.com/AlexisJVillarruelEng/FotorecetaAndroid" target="_blank"><img src="https://i.imgur.com/jRmfhVZ.png" width="200" alt="Flavo App Android"></a>
@@ -66,17 +78,9 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 </a>
 </p>
 <p>Aplicación móvil nativa desarrollada Android que consume API de recetas para dar recetas aleatorias, búsqueda de recetas y permite guardar las recetas favoritas en local. App construida con clean Architecture y Despliegue continuo CI / CD mediante Github Actions el cual tiene la función de empezar a lanzar test unitarios y comprobar compilacion de la App .</p>
-</div>                                                                                      
+</div>
 </td>
-
-
-
-
-
-
-<table>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 <h3 align="center">Inventario | IOS </h3>
 <div align="center">
 <a href="https://github.com/AlexisJVillarruelEng/InventarioGpromecIOS" target="_blank"><img src="https://i.imgur.com/va9EdnL.png" width="200" alt="Inventario Gpromec version IOS"></a>
@@ -87,14 +91,13 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 </p>
 <p>Aplicación móvil nativa desarrollada SwiftUI (iOS) para el control de inventario y operaciones internas de Gpromec.
 Permite gestionar trabajadores, ítems, ubicaciones y movimientos de materiales, manteniendo trazabilidad y control en tiempo real con conexión a Supabase (PostgreSQL + API REST).</p>
-</div>                                                                                      
+</div>
 </td>
-
-
-<td width="50%">
-<br>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3 align="center">Sistema Intranet Gestion Proyctos IPERC</h3>
-<div align="center">                                       
+<div align="center">
 <a href="https://github.com/AlexisJVillarruelEng/Web_GP" target="_blank"><img src="https://i.imgur.com/KZxQ1Z8.png" width="400" alt="Web interna Gestion Proyectos"></a>
 <br>
 <p>
@@ -102,15 +105,10 @@ Permite gestionar trabajadores, ítems, ubicaciones y movimientos de materiales,
 <img src="https://img.shields.io/badge/CÓDIGO-ff9?style=for-the-badge&logo=github&logoColor=black">
 </a>
 </p>
-</p>Creacion de Intranet con Vue y Quasar para la gestión de matrices IPERC, Trabajadores, Firmas. Conectado a Backend interno por Rest API.</p>
-</div>                                                             
-</table>                                                                                 
+<p>Creacion de Intranet con Vue y Quasar para la gestión de matrices IPERC, Trabajadores, Firmas. Conectado a Backend interno por Rest API.</p>
 </div>
-<br>
-
-<table>
-<tr>
-<td width="50%">
+</td>
+<td width="50%" valign="top">
 <h3 align="center">Gadget para personas sin capacidad auditiva | IoT & Embedded ML</h3>
 <div align="center">
 <a href="https://github.com/alexisjhair14/alexisjhair14-project-1" target="_blank">
@@ -135,22 +133,23 @@ Incluye retroalimentación háptica direccional, LEDs de estado y comunicación 
 
 </div>
 </td>
-
-<td width="50%">
-               <br>
+</tr>
+<tr>
+<td colspan="2">
 <h3 align="center">API Gestion de Proyectos</h3>
-<div align="center">                                       
-<a href="https://github.com/AlexisJVillarruelEng/GPROMEC.API" target="_blank"><img src="https://i.imgur.com/jnOjDGQ.png" width="400" alt="Web interna Gestion Proyectos"></a>
+<div align="center">
+<a href="https://github.com/AlexisJVillarruelEng/GPROMEC.API" target="_blank"><img src="https://i.imgur.com/jnOjDGQ.png" width="700" alt="Web interna Gestion Proyectos"></a>
 <br>
 <p>
 <a href="https://github.com/AlexisJVillarruelEng/GPROMEC.API" target="_blank">
 <img src="https://img.shields.io/badge/CÓDIGO-ff9?style=for-the-badge&logo=github&logoColor=black">
 </a>
 </p>
-</p>API para el control de matriz IPERC, proyectos, trabajadores y clientes de empresa metal mecánica Gpromec.</p>
-</div>                                                             
-</table>                                                                                 
+<p>API para el control de matriz IPERC, proyectos, trabajadores y clientes de empresa metal mecánica Gpromec.</p>
 </div>
+</td>
+</tr>
+</table>
 <br>
 
 
