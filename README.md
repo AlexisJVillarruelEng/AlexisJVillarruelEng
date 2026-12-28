@@ -8,7 +8,7 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 </span>
 
 - 📫 Contáctame en: <a href="mailto:alexisvillarruelj14@gmail.com">alexisvillarruelj14@gmail.com</a>
-- 🌐 Website      : <a href= "https://alexisvillarruel.framer.website"> alexisvillarruelPortfolio.com </a>
+- 🌐 Website      : <a href= "https://alexisvillarruel.alexisvillarruelj14.workers.dev"> alexisvillarruelPortfolio.com </a>
 
 ## My Skills Include
 
@@ -124,14 +124,14 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 <td width="50%" valign="top">
 <h3 align="center">Gadget para personas sin capacidad auditiva | IoT & Embedded ML</h3>
 <div align="center">
-<a href="https://github.com/alexisjhair14/alexisjhair14-project-1" target="_blank">
+<a href="https://github.com/AlexisJVillarruelEng/LentesIOT" target="_blank">
   <img src="https://i.imgur.com/iexab8B.png"
        width="200"
        alt="Gadget para personas sin capacidad auditiva IoT Hardware">
 </a>
 
 <p>
-<a href="https://github.com/alexisjhair14/alexisjhair14-project-1" target="_blank">
+<a href="https://github.com/AlexisJVillarruelEng/LentesIOT" target="_blank">
 <img src="https://img.shields.io/badge/CÓDIGO-ff9?style=for-the-badge&logo=github&logoColor=black">
 </a>
 </p>
