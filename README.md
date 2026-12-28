@@ -37,6 +37,20 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 <table>
 <tr>
 <td width="50%" valign="top">
+<h3 align="center">Di Conmigo | Web App (PWA)</h3>
+<div align="center">
+<img src="assets/di-conmigo-logo.png" width="64" alt="Logo de Di Conmigo">
+<br><br>
+<a href="https://di-conmigo.alexisvillarruelj14.workers.dev" target="_blank"><img src="assets/di-conmigo-web.png" width="400" alt="Di Conmigo"></a>
+<p>
+<a href="https://di-conmigo.alexisvillarruelj14.workers.dev" target="_blank">
+<img src="https://img.shields.io/badge/VER_APP-ff9?style=for-the-badge&logo=googlechrome&logoColor=black">
+</a>
+</p>
+<p>Juego para que niños digan sus primeras palabras junto a un adulto: escucha su voz y celebra. Funciona sin internet. React, TypeScript y Cloudflare Workers.</p>
+</div>
+</td>
+<td width="50%" valign="top">
 <h3 align="center">Kargo | Web App (PWA)</h3>
 <div align="center">
 <img src="assets/kargo-logo.png" width="64" alt="Logo de Kargo">
@@ -50,6 +64,8 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 <p>Conecta clientes con transportistas de carga verificados en Perú: solicitud de viaje, chat, evidencias y comprobantes. React, TypeScript, Hono, Cloudflare Workers y Postgres.</p>
 </div>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3 align="center">Pactado (Oficios Pro) | Web App</h3>
 <div align="center">
@@ -64,8 +80,6 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 <p>Demo que conecta clientes con técnicos y profesionales en Lima: ofertas, chat en vivo, videollamadas y reseñas. React, TypeScript, Hono, Cloudflare Workers y Postgres.</p>
 </div>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3 align="center">App FLAVO | Android </h3>
 <div align="center">
@@ -78,6 +92,8 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 <p>App Android nativa para descubrir, buscar y guardar recetas favoritas en el teléfono. Clean Architecture, consumo de API, pruebas unitarias y CI/CD con GitHub Actions.</p>
 </div>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3 align="center">Inventario | IOS </h3>
 <div align="center">
@@ -90,8 +106,6 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 <p>App iOS en SwiftUI para controlar el inventario de Gpromec: trabajadores, ítems, ubicaciones y movimientos en tiempo real. Supabase, PostgreSQL y API REST.</p>
 </div>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3 align="center">Sistema Intranet Gestion Proyectos IPERC</h3>
 <div align="center">
@@ -105,6 +119,8 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 <p>Intranet para gestionar matrices IPERC, trabajadores y firmas de proyectos. Hecha con Vue y Quasar, conectada a un backend interno por API REST.</p>
 </div>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3 align="center">Gadget para personas sin capacidad auditiva | IoT & Embedded ML</h3>
 <div align="center">
@@ -124,12 +140,10 @@ Soy desarrollador de software. Entiendo el problema del negocio y lo convierto e
 
 </div>
 </td>
-</tr>
-<tr>
-<td colspan="2">
+<td width="50%" valign="top">
 <h3 align="center">API Gestion de Proyectos</h3>
 <div align="center">
-<a href="https://github.com/AlexisJVillarruelEng/GPROMEC.API" target="_blank"><img src="https://i.imgur.com/jnOjDGQ.png" width="700" alt="Web interna Gestion Proyectos"></a>
+<a href="https://github.com/AlexisJVillarruelEng/GPROMEC.API" target="_blank"><img src="https://i.imgur.com/jnOjDGQ.png" width="400" alt="Web interna Gestion Proyectos"></a>
 <br>
 <p>
 <a href="https://github.com/AlexisJVillarruelEng/GPROMEC.API" target="_blank">
