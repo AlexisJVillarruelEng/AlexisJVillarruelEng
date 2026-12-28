@@ -3,9 +3,7 @@
 <h2 width="30px">&nbspAbout me</h2>
 </span>
 
-Soy desarrollador de software enfocado en la creación de soluciones tecnológicas que resuelven problemas reales en personas y organizaciones. Me motiva entender a profundidad los desafíos del negocio y transformarlos en productos digitales eficientes, escalables y centrados en el usuario.
-Trabajo bajo principios de diseño limpio y arquitecturas sólidas, priorizando la calidad, el rendimiento y la mantenibilidad. Tengo un enfoque orientado a resultados, donde la tecnología es un medio para optimizar procesos, mejorar la toma de decisiones y generar valor tangible.
-Me interesa participar en proyectos que integren innovación, automatización e inteligencia artificial, aprovechando herramientas modernas para construir soluciones que impacten de manera positiva tanto en la operación de las empresas como en la experiencia de sus usuarios.
+Soy desarrollador de software. Entiendo el problema del negocio y lo convierto en productos digitales claros, escalables y centrados en las personas. Trabajo con diseño limpio y arquitecturas sólidas, y me interesan los proyectos con automatización e inteligencia artificial.
 
 </span>
 
@@ -49,7 +47,7 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 <img src="https://img.shields.io/badge/VER_APP-ff9?style=for-the-badge&logo=googlechrome&logoColor=black">
 </a>
 </p>
-<p>Plataforma web que conecta clientes con transportistas de carga verificados en Perú: búsqueda, solicitud de viaje, chat, enlace para el conductor con evidencias e incidentes, comprobantes, notificaciones push e instalación como app. Construida con React + TypeScript, Hono en Cloudflare Workers, Postgres (Neon), R2 y CI/CD mediante GitHub Actions.</p>
+<p>Conecta clientes con transportistas de carga verificados en Perú: solicitud de viaje, chat, evidencias y comprobantes. React, TypeScript, Hono, Cloudflare Workers y Postgres.</p>
 </div>
 </td>
 <td width="50%" valign="top">
@@ -63,7 +61,7 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 <img src="https://img.shields.io/badge/VER_APP-ff9?style=for-the-badge&logo=googlechrome&logoColor=black">
 </a>
 </p>
-<p>Plataforma web (demo) que conecta clientes con técnicos y profesionales en Lima: publicas lo que necesitas, recibes ofertas y pactas el precio antes de empezar. Incluye chat en vivo, llamadas de voz y video, reseñas y panel de administración. Construida con React + TypeScript, Hono en Cloudflare Workers, Postgres (Neon), R2 y CI/CD mediante GitHub Actions.</p>
+<p>Demo que conecta clientes con técnicos y profesionales en Lima: ofertas, chat en vivo, videollamadas y reseñas. React, TypeScript, Hono, Cloudflare Workers y Postgres.</p>
 </div>
 </td>
 </tr>
@@ -77,7 +75,7 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 <img src="https://img.shields.io/badge/CÓDIGO-ff9?style=for-the-badge&logo=github&logoColor=black">
 </a>
 </p>
-<p>Aplicación móvil nativa desarrollada Android que consume API de recetas para dar recetas aleatorias, búsqueda de recetas y permite guardar las recetas favoritas en local. App construida con clean Architecture y Despliegue continuo CI / CD mediante Github Actions el cual tiene la función de empezar a lanzar test unitarios y comprobar compilacion de la App .</p>
+<p>App Android nativa para descubrir, buscar y guardar recetas favoritas en el teléfono. Clean Architecture, consumo de API, pruebas unitarias y CI/CD con GitHub Actions.</p>
 </div>
 </td>
 <td width="50%" valign="top">
@@ -89,14 +87,13 @@ Me interesa participar en proyectos que integren innovación, automatización e 
 <img src="https://img.shields.io/badge/CÓDIGO-ff9?style=for-the-badge&logo=github&logoColor=black">
 </a>
 </p>
-<p>Aplicación móvil nativa desarrollada SwiftUI (iOS) para el control de inventario y operaciones internas de Gpromec.
-Permite gestionar trabajadores, ítems, ubicaciones y movimientos de materiales, manteniendo trazabilidad y control en tiempo real con conexión a Supabase (PostgreSQL + API REST).</p>
+<p>App iOS en SwiftUI para controlar el inventario de Gpromec: trabajadores, ítems, ubicaciones y movimientos en tiempo real. Supabase, PostgreSQL y API REST.</p>
 </div>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3 align="center">Sistema Intranet Gestion Proyctos IPERC</h3>
+<h3 align="center">Sistema Intranet Gestion Proyectos IPERC</h3>
 <div align="center">
 <a href="https://github.com/AlexisJVillarruelEng/Web_GP" target="_blank"><img src="https://i.imgur.com/KZxQ1Z8.png" width="400" alt="Web interna Gestion Proyectos"></a>
 <br>
@@ -105,7 +102,7 @@ Permite gestionar trabajadores, ítems, ubicaciones y movimientos de materiales,
 <img src="https://img.shields.io/badge/CÓDIGO-ff9?style=for-the-badge&logo=github&logoColor=black">
 </a>
 </p>
-<p>Creacion de Intranet con Vue y Quasar para la gestión de matrices IPERC, Trabajadores, Firmas. Conectado a Backend interno por Rest API.</p>
+<p>Intranet para gestionar matrices IPERC, trabajadores y firmas de proyectos. Hecha con Vue y Quasar, conectada a un backend interno por API REST.</p>
 </div>
 </td>
 <td width="50%" valign="top">
@@ -123,13 +120,7 @@ Permite gestionar trabajadores, ítems, ubicaciones y movimientos de materiales,
 </a>
 </p>
 
-<p>
-Proyecto de <b>lentes inteligentes IoT</b> desarrollado en colaboración con un equipo universitario, orientado a la
-detección y clasificación de sonidos ambientales mediante <b>Machine Learning embebido</b>.
-El sistema utiliza un <b>ESP32</b>, micrófonos I2S (INMP441) y un modelo entrenado en <b>Edge Impulse</b> (UrbanSound8K)
-para identificar sonidos de riesgo como sirenas y claxon, determinando además la dirección del sonido.
-Incluye retroalimentación háptica direccional, LEDs de estado y comunicación BLE con una aplicación móvil.
-</p>
+<p>Lentes inteligentes que detectan sirenas y claxon, y avisan con vibración de dónde vienen. ESP32, Edge Impulse, micrófonos I2S y Bluetooth. Proyecto universitario en equipo.</p>
 
 </div>
 </td>
@@ -145,7 +136,7 @@ Incluye retroalimentación háptica direccional, LEDs de estado y comunicación 
 <img src="https://img.shields.io/badge/CÓDIGO-ff9?style=for-the-badge&logo=github&logoColor=black">
 </a>
 </p>
-<p>API para el control de matriz IPERC, proyectos, trabajadores y clientes de empresa metal mecánica Gpromec.</p>
+<p>API para gestionar matrices IPERC, proyectos, trabajadores y clientes de la empresa metalmecánica Gpromec.</p>
 </div>
 </td>
 </tr>
